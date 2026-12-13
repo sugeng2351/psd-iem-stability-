@@ -1,0 +1,4 @@
+Source repo : https://github.com/librosa/data/tree/main/audio
+Source file : 147793__setuniman__sweet-waltz-0i-22mi.hq.ogg
+Original SR : 44100 Hz
+Output file : sample_music_48k.wav (48000 Hz, mono, 8.00 s)

@@ -1,0 +1,10 @@
+file_wav,skenario,status_sistem,is_finite,peak_abs,clipping_pct,mse_vs_original,rmse_vs_original,snr_db_vs_original,spectral_rmse_db
+01_original.wav,Original Audio (Referensi),Referensi,True,0.70794677734375,0.0,0.0,0.0,inf,0.0
+02_kz_saga_balanced.wav,KZ Saga Balanced (H_KZ),Stabil (BIBO),True,0.8166364207062841,0.0,0.0033266408355189275,0.05767703906684988,9.440804136664605,5.732955469337909
+03_kz_saga_autoeq_sos_stable.wav,KZ Saga + AutoEq SOS (Stabil),Stabil (BIBO),True,0.5887876361730382,0.0,0.0030644122503689837,0.05535713368996794,9.797391381618182,7.1901847494447955
+04_kz_saga_extreme_q_ringing.wav,KZ Saga PEQ Extreme-Q 30x (Ringing),Stabil (Ringing),True,0.5950298537495271,0.0,0.005159504216388849,0.07182968896207785,7.534783562804337,8.820295430798444
+05_kz_saga_directform_unstable.wav,KZ Saga Direct Form 16-bit Q14 (Tak Stabil),Tidak Stabil (|p|>1),False,inf,100.0,inf,inf,-inf,inf
+06_cai_wenji_analog.wav,Cai Wenji Analog (H_CW),Stabil (BIBO),True,0.783760964498678,0.0,0.002999695610202977,0.054769476994061,9.890091404314884,4.275738307341969
+07_cai_wenji_inverse_stable.wav,Cai Wenji + Invers G_min (Pulih ke Original),Stabil (BIBO),True,0.7079467773437449,0.0,3.1170002932992454e-28,1.765502844319217e-14,inf,3.131512029038201e-13
+08_cai_wenji_inverse_nmp_unstable.wav,Cai Wenji + Invers G_nmp (Tak Stabil),Tidak Stabil (|p|>1),False,inf,100.0,inf,inf,-inf,inf
+(verifikasi_konvolusi),Verifikasi Konvolusi x*h vs sosfilt (KZ Saga),Ekuivalensi LTI,True,0.8166364207062677,0.0,1.755030588960425e-27,4.1893085216541705e-14,inf,2.756446378243758e-13
