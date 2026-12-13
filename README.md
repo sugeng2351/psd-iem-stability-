@@ -1,4 +1,4 @@
-# Analisis Kestabilan Pemrosesan Suara Digital Domain-$Z$ pada Dua IEM: KZ Saga Balanced vs Harmonic Empire Cai Wenji
+# Analisis Kestabilan Pemrosesan Suara Digital Domain-Z pada Dua IEM: KZ Saga Balanced vs Harmonic Empire Cai Wenji
 
 Proyek **Pengolahan Sinyal Digital (PSD)** yang memodelkan, menguji, dan membandingkan kestabilan pemrosesan suara digital di bidang-$Z$ pada dua *In-Ear Monitor* (IEM) *single dynamic driver* menggunakan data pengukuran asli dari **satu rig coupler yang sama** (`fernandagunsan.squig.link`), parameter equalizer resmi (`jaakkopasanen/AutoEq`), dan sampel audio musik riil $48\text{ kHz}$ (`librosa/data`):
 - **KZ Saga (Balanced Version):** dimodelkan fungsi transfer $H_{\text{KZ}}(z)$ dan diuji kestabilan *Parametric Equalizer* (PEQ) 10-band berantai lintas skala *Gain/Q-factor*, kuantisasi *fixed-point* (`16-bit Q14` vs `24-bit Q22`), serta arsitektur **Direct Form (`b, a`)** vs **Second-Order Sections (`sos`)**.
