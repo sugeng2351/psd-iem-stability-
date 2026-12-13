@@ -38,9 +38,6 @@ psd-iem-stability/
 │   ├── audio/                                   # Audio musik riil (48 kHz mono 8 s)
 │   ├── fr/                                      # Pengukuran REW L/R dari fernandagunsan.squig.link
 │   └── peq/                                     # Preset resmi AutoEq KZ Saga
-├── docs/
-│   ├── 01_perumusan_masalah_minggu1.md          # Dokumen target Minggu 1 & pembagian peran
-│   └── 02_kerangka_laporan_slide_video.md       # Kerangka laporan (a-e), slide, storyboard, & SIDIA
 ├── notebooks/
 │   └── analisis_kestabilan_iem_domain_z.ipynb   # Notebook analisis & pemutar audio interaktif
 ├── outputs/
